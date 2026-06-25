@@ -4,6 +4,12 @@ This is a React Native (Expo) implementation of a Server-Driven UI homepage for 
 
 Everything you see on screen — the hero banner, every product grid, every horizontal collection, the theme, the campaign overlay — is described in a single mock payload under `src/data/`. Swap the payload, the screen changes. The client never recompiles.
 
+## Demo video
+
+[![Watch the demo on Loom](https://cdn.loom.com/sessions/thumbnails/30399ab1862e4d9a8d659056d5239d98-with-play.gif)](https://www.loom.com/share/30399ab1862e4d9a8d659056d5239d98)
+
+A two-minute walk-through of the campaign switcher, cart isolation with live render-counts in the console, the quantity stepper, and the planted unknown-block / malformed-block fixtures dropping silently without breaking the feed. **[Open on Loom →](https://www.loom.com/share/30399ab1862e4d9a8d659056d5239d98)**
+
 ## How it's put together
 
 ```
