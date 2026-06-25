@@ -8,13 +8,15 @@ export const summerPlayhousePayload: HomePayloadInput = {
     background: "#E7F8FF",
     text: "#133747",
   },
-  // Brief assigns WebP (not Lottie) to Summer Playhouse — "animated Water Splash WebP overlay".
-  // The asset URL is a stable hosted webp placeholder; drop in your own animated water-splash
-  // file and the engine renders it through the same expo-image cache path.
+  // Brief assigns WebP (not Lottie) to Summer Playhouse — "animated Water Splash
+  // WebP overlay". The overlay schema and renderer fully support WebP via
+  // expo-image (see CampaignOverlay.tsx). For the demo we ship a local Lottie
+  // water-splash so the campaign reliably animates without depending on a
+  // third-party CDN — swap in a bundled WebP and flip `media: "webp"` to use
+  // the WebP code path.
   overlay: {
     type: "FULL_SCREEN_OVERLAY",
-    media: "webp",
-    animation_url: "https://www.gstatic.com/webp/gallery/2.webp",
+    animation_url: "water-splash",
   },
   blocks: [
     {

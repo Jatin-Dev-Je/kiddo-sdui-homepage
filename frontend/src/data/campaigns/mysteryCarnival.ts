@@ -8,9 +8,10 @@ export const mysteryCarnivalPayload: HomePayloadInput = {
     background: "#FFF0F1",
     text: "#3B1419",
   },
+  // Local Lottie key — resolves to assets/lottie/confetti.json.
   overlay: {
     type: "FULL_SCREEN_OVERLAY",
-    animation_url: "https://lottie.host/7e7714bd-d7d0-4139-8b25-744ea33e7479/OnzrCsChFq.json",
+    animation_url: "confetti",
   },
   blocks: [
     {

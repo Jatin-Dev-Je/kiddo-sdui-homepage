@@ -10,9 +10,11 @@ export const backToSchoolPayload: HomePayloadInput = {
     background: "#FFD600",
     text: "#0D1B3F",
   },
+  // Local Lottie key — resolves to assets/lottie/paper-planes.json. Bundled
+  // with the app so we don't depend on any third-party CDN at runtime.
   overlay: {
     type: "FULL_SCREEN_OVERLAY",
-    animation_url: "https://lottie.host/4ac7404d-c19a-4f70-b44c-e0f43e8f65f9/R3ti6rmc9T.json",
+    animation_url: "paper-planes",
   },
   blocks: [
     {
